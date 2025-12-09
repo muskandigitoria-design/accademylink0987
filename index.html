@@ -159,23 +159,6 @@
     }
   </style>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '4275212926069966');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=4275212926069966&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 </head>
 
 <body>
@@ -219,12 +202,72 @@ src="https://www.facebook.com/tr?id=4275212926069966&ev=PageView&noscript=1"
     <a href="https://t.me/+31cBvfp3HBBkMTQ1">Contact Us</a>
   </div>
 
+  <!-- Your Timer Script -->
   <script>
     let countdown = 5;
-    function updateTimer() {
+    setInterval(() => {
       document.getElementById("countdown").innerText = countdown;
       countdown--;
-    }
+    }, 1000);
+  </script>
+
+  <!-- Your Inserted JSON + Token -->
+  <script>
+    // YOUR TOKEN
+    const fb_access_token = 
+"EAAR2aaRz3D0BQClwNFJpFXNXsQACKZBTOB4HSBjy4Mn630orb0DptfWcJf1EcFZC9IilXQbOeXZAWyhW9H45Dr4Ruwa00neyOinrRh5nWX07d0vqz0gtqqTCsZC5rZB0g5rf2EILaQGQCpZBLZBeineudtcGhREOIFcMgzpU5nV0rUdfNqv0oNoT1hYZCK1dgWDEzQZDZD";
+
+    // FIRST JSON BLOCK
+    const capi_event_1 = {
+      "data": [
+        {
+          "event_name": "subscriber",
+          "event_time": 1765279637,
+          "action_source": "website",
+          "user_data": {
+            "em": ["7b17fb0bd173f625b58636fb796407c22b3d16fc78302d79f0fd30c2fc2fc068"],
+            "ph": [null]
+          },
+          "attribution_data": {
+            "attribution_share": "0.3"
+          },
+          "custom_data": {
+            "currency": "INR",
+            "value": 85
+          },
+          "original_event_data": {
+            "event_name": "Lead",
+            "event_time": 1765279637
+          }
+        }
+      ]
+    };
+
+    // SECOND JSON BLOCK
+    const capi_event_2 = {
+      "data": [
+        {
+          "event_name": "subscriber",
+          "event_time": 1765279637,
+          "action_source": "website",
+          "user_data": {
+            "em": ["7b17fb0bd173f625b58636fb796407c22b3d16fc78302d79f0fd30c2fc2fc068"],
+            "ph": [null]
+          },
+          "attribution_data": {
+            "attribution_share": "0.3"
+          },
+          "custom_data": {
+            "currency": "INR",
+            "value": 85
+          },
+          "original_event_data": {
+            "event_name": "Subscriber",
+            "event_time": 1765279637
+          }
+        }
+      ]
+    };
   </script>
 
 </body>
